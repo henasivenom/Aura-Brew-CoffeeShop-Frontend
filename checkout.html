@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Aura Brew</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Mobile Menu Toggle -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <div class="cup"></div>
+                    <div class="steam"></div>
+                </div>
+                <span class="logo-text">Aura Brew</span>
+            </div>
+            
+            <label for="menu-toggle" class="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="checkout.html" class="active">Checkout</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Checkout</h1>
+            <p>Complete your order</p>
+        </div>
+    </section>
+
+    <!-- Checkout Section -->
+    <section class="checkout-section">
+        <div class="container">
+            <div class="checkout-grid">
+                
+                <!-- Order Form -->
+                <div class="checkout-form-container">
+                    <h2>Shipping Information</h2>
+                    
+                    <form class="checkout-form" action="#" method="post">
+                        <div class="form-section">
+                            <h3>Contact Details</h3>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name *</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="lastName">Last Name *</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-section">
+                            <h3>Shipping Address</h3>
+                            
+                            <div class="form-group">
+                                <label for="address">Street Address *</label>
+                                <input type="text" id="address" name="address" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="apartment">Apartment, Suite, etc. (Optional)</label>
+                                <input type="text" id="apartment" name="apartment">
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="city">City *</label>
+                                    <input type="text" id="city" name="city" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="state">State *</label>
+                                    <select id="state" name="state" required>
+                                        <option value="">Select State</option>
+                                        <option value="WA">Washington</option>
+                                        <option value="CA">California</option>
+                                        <option value="OR">Oregon</option>
+                                        <option value="NY">New York</option>
+                                        <option value="TX">Texas</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="zipCode">ZIP Code *</label>
+                                <input type="text" id="zipCode" name="zipCode" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-section">
+                            <h3>Delivery Options</h3>
+                            
+                            <div class="radio-group">
+                                <input type="radio" id="standard" name="delivery" value="standard" checked>
+                                <label for="standard" class="radio-label">
+                                    <div class="radio-content">
+                                        <span class="radio-title">Standard Delivery (5-7 days)</span>
+                                        <span class="radio-price">$5.00</span>
+                                    </div>
+                                </label>
+                            </div>
+                            
+                            <div class="radio-group">
+                                <input type="radio" id="express" name="delivery" value="express">
+                                <label for="express" class="radio-label">
+                                    <div class="radio-content">
+                                        <span class="radio-title">Express Delivery (2-3 days)</span>
+                                        <span class="radio-price">$12.00</span>
+                                    </div>
+                                </label>
+                            </div>
+                            
+                            <div class="radio-group">
+                                <input type="radio" id="overnight" name="delivery" value="overnight">
+                                <label for="overnight" class="radio-label">
+                                    <div class="radio-content">
+                                        <span class="radio-title">Overnight Delivery</span>
+                                        <span class="radio-price">$25.00</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-section">
+                            <h3>Special Instructions</h3>
+                            
+                            <div class="form-group">
+                                <label for="notes">Order Notes (Optional)</label>
+                                <textarea id="notes" name="notes" rows="4" placeholder="Any special requests or delivery instructions..."></textarea>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">Complete Order</button>
+                    </form>
+                </div>
+                
+                <!-- Order Summary -->
+                <div class="order-summary">
+                    <h2>Order Summary</h2>
+                    
+                    <div class="summary-items">
+                        <div class="empty-cart">
+                            <div class="empty-cart-icon">☕</div>
+                            <h3>Your cart is empty</h3>
+                            <p>Browse our <a href="menu.html" class="btn-link">menu</a> to add some delicious items!</p>
+                        </div>
+                    </div>
+                    
+                    <div class="summary-divider"></div>
+                    
+                    <div class="summary-totals">
+                        <div class="total-row">
+                            <span>Subtotal</span>
+                            <span>$0.00</span>
+                        </div>
+                        
+                        <div class="total-row">
+                            <span>Shipping</span>
+                            <span>$0.00</span>
+                        </div>
+                        
+                        <div class="total-row">
+                            <span>Tax (10%)</span>
+                            <span>$0.00</span>
+                        </div>
+                        
+                        <div class="summary-divider"></div>
+                        
+                        <div class="total-row final-total">
+                            <span>Total</span>
+                            <span>$0.00</span>
+                        </div>
+                    </div>
+                    
+                    <div class="promo-code">
+                        <input type="text" placeholder="Promo Code">
+                        <button class="btn-promo">Apply</button>
+                    </div>
+                    
+                    <div class="secure-checkout">
+                        <div class="secure-icon">🔒</div>
+                        <p>Secure Checkout - Your information is protected</p>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo footer-logo">
+                        <div class="logo-icon">
+                            <div class="cup"></div>
+                            <div class="steam"></div>
+                        </div>
+                        <span class="logo-text">Aura Brew</span>
+                    </div>
+                    <p>Crafting exceptional coffee experiences since 2020.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Hours</h4>
+                    <ul>
+                        <li>Monday - Friday: 7am - 8pm</li>
+                        <li>Saturday: 8am - 9pm</li>
+                        <li>Sunday: 8am - 7pm</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>123 Coffee Lane</li>
+                        <li>Seattle, WA 98101</li>
+                        <li>info@aurabrew.com</li>
+                        <li>(206) 555-BREW</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aura Brew. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
